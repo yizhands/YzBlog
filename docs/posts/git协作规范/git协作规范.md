@@ -1,8 +1,9 @@
 ---
 title: Git 协作规范
 date: 2026-08-12
-category: 工程化
 tags:
+  - 开发/工程化与工具
+keywords:
   - Git
   - 协作
   - 规范

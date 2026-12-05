@@ -1,8 +1,9 @@
 ---
 title: VitePress 个人博客搭建指南
 date: 2026-07-16
-category: 前端
 tags:
+  - 开发/前端与建站
+keywords:
   - VitePress
   - 博客
   - Vue

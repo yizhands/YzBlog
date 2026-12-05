@@ -7,11 +7,19 @@ defineProps<{
     frontmatter: {
       title: string
       date: string
-      category?: string
       tags?: string[]
+      keywords?: string[]
     }
   }>
 }>()
+
+const tagHref = (tag: string) =>
+  withBase(`/tags.html#${encodeURIComponent(tag.replaceAll('/', '-'))}`)
+
+const keywordHref = (keyword: string) =>
+  withBase(`/tags.html#${encodeURIComponent(`kw-${keyword.replaceAll('/', '-')}`)}`)
+
+const tagLabel = (tag: string) => tag.split('/').pop() || tag
 </script>
 
 <template>
@@ -26,21 +34,27 @@ defineProps<{
       </div>
       <div class="post-meta">
         <span class="post-date">{{ post.frontmatter.date }}</span>
-        <a
-          v-if="post.frontmatter.category"
-          :href="withBase(`/categories#${encodeURIComponent(post.frontmatter.category)}`)"
-          class="post-category"
-        >
-          {{ post.frontmatter.category }}
-        </a>
+
         <span v-if="post.frontmatter.tags?.length" class="post-tags">
           <a
             v-for="tag in post.frontmatter.tags"
             :key="tag"
-            :href="withBase(`/tags#${encodeURIComponent(tag)}`)"
+            :href="tagHref(tag)"
             class="post-tag"
+            :title="tag"
           >
-            #{{ tag }}
+            {{ tagLabel(tag) }}
+          </a>
+        </span>
+
+        <span v-if="post.frontmatter.keywords?.length" class="post-keywords">
+          <a
+            v-for="keyword in post.frontmatter.keywords.slice(0, 3)"
+            :key="keyword"
+            :href="keywordHref(keyword)"
+            class="post-keyword"
+          >
+            #{{ keyword }}
           </a>
         </span>
       </div>

@@ -1,14 +1,15 @@
-<!-- ---
+---
 title: 腾讯云服务器安装 MySQL Redis
 date: 2026-07-16
-category: 运维
 tags:
+  - 运维/基础设施运维
+keywords:
   - 服务器
   - MySQL
   - Redis
   - 腾讯云
   - 部署
---- -->
+---
 
 # 腾讯云服务器安装mysql redis
 

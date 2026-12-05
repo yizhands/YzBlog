@@ -1,8 +1,9 @@
 ---
 title: minIO 使用笔记
 date: 2024-07-16
-category: 中间件
 tags:
+  - 开发/中间件
+keywords:
   - minIO
   - 对象存储
   - 部署

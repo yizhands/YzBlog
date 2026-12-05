@@ -8,21 +8,27 @@ hero:
   actions:
     - theme: brand
       text: 开始阅读
-      link: /categories
+      link: /tags
     - theme: alt
       text: GitHub
       link: https://github.com/yizhands
 
 features:
-  - icon: 🖥️
-    title: 全栈开发
-    details: JavaScript、TypeScript、Vue、Java、SpringBoot、SpringCloud 等技术探索
+  - icon: 💼
+    title: 业务
+    details: 主数据、供应链、生产、质量、财务、人力、设备、项目与报表
+    link: /tags.html#业务
+    linkText: 浏览业务标签
+  - icon: 💻
+    title: 开发
+    details: 编程语言、数据库、中间件、前端、架构与工程化
+    link: /tags.html#开发
+    linkText: 浏览开发标签
   - icon: 🛠️
-    title: 工程化
-    details: Vite、Webpack、CI/CD 等工程化实践
-  - icon: 💡
-    title: 经验分享
-    details: 踩坑记录、最佳实践、性能优化等实战经验
+    title: 运维
+    details: 监控、桌面服务、基础设施、安全、容灾与资产成本
+    link: /tags.html#运维
+    linkText: 浏览运维标签
 ---
 
 <script setup>

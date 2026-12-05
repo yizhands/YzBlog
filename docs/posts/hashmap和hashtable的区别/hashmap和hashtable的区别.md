@@ -1,11 +1,13 @@
 ---
 title: HashMap 和 HashTable 的区别
 date: 2021-07-11
-category: JAVA基础
 tags:
+  - 开发/编程语言
+keywords:
   - Java
   - 集合
   - 数据结构
+  - HashMap
 ---
 
 ### **1\. 引言**

@@ -1,8 +1,9 @@
 ---
 title: Markdown 使用笔记
 date: 2026-07-16
-category: 工具
 tags:
+  - 开发/工程化与工具
+keywords:
   - Markdown
 ---
 

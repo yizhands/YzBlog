@@ -4,7 +4,7 @@ export default defineConfig({
   // 站点基础信息
   lang: 'zh-CN',                    // 语言：简体中文
   title: 'YiZhanBlog',                  // 站点标题（显示在浏览器标签页）
-  description: '前端技术博客 — 记录学习，分享技术', // SEO 描述
+  description: '业务、开发与运维的标签化技术笔记', // SEO 描述
 
   // 站点根路径（项目站点部署到 https://yizhands.github.io/YzBlog/，仓库名 YzBlog）
   base: '/YzBlog/',
@@ -25,18 +25,10 @@ export default defineConfig({
     // 顶部导航栏
     nav: [
       { text: '首页', link: '/' },
-      { text: '分类', link: '/categories' },
+      { text: '业务', link: '/tags#业务' },
+      { text: '开发', link: '/tags#开发' },
+      { text: '运维', link: '/tags#运维' },
       { text: '标签', link: '/tags' },
-    ],
-
-    // 侧边栏（目前为静态占位，实际文章列表由首页 PostList 组件渲染）
-    sidebar: [
-      {
-        text: '最近文章',
-        items: [
-          { text: '文章列表', link: '#' },
-        ],
-      },
     ],
 
     // 顶部导航栏右侧社交链接
